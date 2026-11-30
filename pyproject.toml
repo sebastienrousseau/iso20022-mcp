@@ -105,7 +105,7 @@ hypothesis = ">=6.100"
 # this file. Both arrive transitively via pytest, but declared here because a
 # test that silently stops running when a transitive drops out is worse than
 # no test.
-packaging = ">=23.0"
+packaging = ">=26.4"
 tomli = { version = ">=2.0", python = "<3.11" }
 
 [build-system]
