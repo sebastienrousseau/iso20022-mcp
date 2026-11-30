@@ -90,7 +90,7 @@ langchain-core = { version = ">=1.7.0", optional = true }
 cryptography = ">=50.0.0"
 # Transitive, via `mcp` -> `httpx`: certifi < 2026.10.19 is affected by
 # PYSEC-2026-4320, and poetry.lock held 2026.10.18.
-certifi = ">=2026.10.19"
+certifi = ">=2026.11.20"
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=9.0.3,<10.0.0"
