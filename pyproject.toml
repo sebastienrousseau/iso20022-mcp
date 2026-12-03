@@ -1,11 +1,11 @@
-# SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 [project]
 name = "iso20022-mcp"
 version = "0.0.18"
 description = "Unified Model Context Protocol (MCP) gateway for ISO 20022: one small set of meta-tools (search, describe, validate, generate, parse) routing across the pain, pacs, camt and acmt message families."
 authors = [
-    { name = "Sebastien Rousseau", email = "sebastian.rousseau@gmail.com" },
+    { name = "Sebastien Rousseau", email = "sebastienrousseau@users.noreply.github.com" },
 ]
 license = "Apache-2.0 OR MIT"
 readme = "README.md"
