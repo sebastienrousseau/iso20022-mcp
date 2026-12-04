@@ -40,7 +40,7 @@ all = [
     "acmt001-mcp>=0.0.13",
 ]
 # Framework adapters -- one extra per supported agent framework.
-langchain = ["langchain-core>=1.7.3"]
+langchain = ["langchain-core>=1.7.7"]
 
 [project.urls]
 homepage = "https://iso20022-mcp.com"
@@ -80,7 +80,7 @@ acmt001-mcp = { version = ">=0.0.13", optional = true }
 # Optional agent-framework adapters (see iso20022_mcp/adapters.py). These are
 # heavy and conflict-prone, so they are strictly optional and are NOT test or
 # runtime dependencies; the base install never imports them.
-langchain-core = { version = ">=1.7.3", optional = true }
+langchain-core = { version = ">=1.7.7", optional = true }
 
 # Transitive, via `mcp` -> `pyjwt[crypto]`. Nothing in this tree
 # constrains it, so a resolver is free to pick a version in the
@@ -90,13 +90,16 @@ langchain-core = { version = ">=1.7.3", optional = true }
 cryptography = ">=50.0.0"
 # Transitive, via `mcp` -> `httpx`: certifi < 2026.10.19 is affected by
 # PYSEC-2026-4320, and poetry.lock held 2026.10.18.
-certifi = ">=2026.10.19"
+certifi = ">=2026.11.20"
+# Transitive, via `mcp` -> `opentelemetry-api`: <= 1.45.1 is affected by
+# GHSA-mf5v-w3w3-f6cg, fixed in 1.45.2.
+opentelemetry-api = ">=1.45.2"
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=9.2.0,<10.0.0"
 pytest-cov = ">=6.0.0,<8.0.0"
 black = "^26.3.1"
-ruff = ">=0.17.3,<0.18"
+ruff = ">=0.17.6,<0.18"
 mypy = ">=2.4.1,<3.0"
 bandit = "^1.7.0"
 # Property-based fuzzing of the tool surface (tests/test_fuzz.py).
@@ -105,7 +108,7 @@ hypothesis = ">=6.100"
 # this file. Both arrive transitively via pytest, but declared here because a
 # test that silently stops running when a transitive drops out is worse than
 # no test.
-packaging = ">=23.0"
+packaging = ">=26.4"
 tomli = { version = ">=2.0", python = "<3.11" }
 
 [build-system]

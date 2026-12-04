@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- `opentelemetry-api` (transitive, via `mcp`) is floored at 1.45.2 in
+  `pyproject.toml` and the CI requirement sets, so no release affected
+  by GHSA-mf5v-w3w3-f6cg can resolve.
 - The release SBOMs (CycloneDX and the pip-licenses manifest) describe
   the locked runtime environment. The SBOM tools are installed outside
   Poetry's venv, so `poetry run` pointed them at their own interpreter
