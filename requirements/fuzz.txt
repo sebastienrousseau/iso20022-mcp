@@ -1632,6 +1632,7 @@ opentelemetry-api==1.45.3 \
     --hash=sha256:7b9fcabfdfda5167446caa86641f085915fc1eb7ea9cbd23038c861f6a3c02bf
     # via
     #   -r requirements/ci.in
+    #   -r requirements/fuzz.in
     #   acmt001-mcp
     #   fastapi
     #   mcp
