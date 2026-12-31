@@ -34,6 +34,7 @@ stdio by default; ``--transport streamable-http`` or ``--transport sse``
 listens on ``--host``/``--port`` instead. See :mod:`iso20022_mcp._cli`.
 """
 
+import argparse
 import json
 from typing import Annotated, Any
 
@@ -401,6 +402,11 @@ def route_iso20022_task(
         "pacs/camt messages. Do not attempt a generate then parse round-trip "
         "for pain or acmt -- they are outbound-only here."
     )
+
+
+def build_parser() -> argparse.ArgumentParser:
+    """The command line of ``iso20022-mcp``; ``make man`` reads it."""
+    return _cli.build_parser("iso20022-mcp", __version__)
 
 
 def main(argv: list[str] | None = None) -> None:

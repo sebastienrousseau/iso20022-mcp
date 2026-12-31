@@ -26,6 +26,7 @@ This runs:
 2. `make type-check`: `mypy` strict mode.
 3. `make test`: `pytest` with 100% line and branch coverage requirement.
 4. `make verify-versions`: proves `pyproject.toml`, `glama.json`, `server.json`, `CITATION.cff`, and `CHANGELOG.md` agree.
+5. `make man-check`: builds the manual page and lets `man` check it.
 
 ## Guidelines
 
