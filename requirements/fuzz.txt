@@ -34,6 +34,9 @@ anyio==4.15.1 \
     #   sse-starlette
     #   starlette
     #   watchfiles
+argparse-manpage==4.8 \
+    --hash=sha256:d55ce1c246479ddd82871170a8cc543a6831bb68c87a298e47f0663a9330b74f
+    # via -r requirements/ci.in
 ast-serialize==0.13.1 \
     --hash=sha256:02686b281ec9b8e9614f6f0db27e12e4cac515f336c5d05b678bc9eb73ff2af5 \
     --hash=sha256:032b09d86c785c3984e975378b7861f2a68ac44e22ba7b07b93a536b2524eeb8 \

@@ -12,6 +12,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.0.19] - 2026-12-06
 
+### Added
+
+- A manual page, `iso20022-mcp(1)`. `make man` builds it from the argument
+  parser with `argparse-manpage`; what the parser cannot say (exit status,
+  examples, where to report a bug) stands in `man/iso20022-mcp.include`.
+  `make install-man` and `make uninstall-man` take `PREFIX` and `DESTDIR`.
+  A test compares the page with `--help` both ways, and CI fails when the
+  page is missing or `man` warns about it. The wheel does not carry the
+  page: poetry-core cannot put files under `share/man`.
+
 ### Changed
 
 - The shared suite conformance file is split by theme into
@@ -43,6 +53,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   installing the runtime set.
 - The MCP Inspector conformance job pins `@modelcontextprotocol/inspector`
   to 2.10.1, so a new npm publish cannot change what CI runs.
+- `docutils` 0.23.2, `filelock` 4.7.0, `urllib3` 2.8.1 and `virtualenv`
+  21.19.0 in the build tools, `opentelemetry-api` 1.46.2, `mypy` 2.5.0 and
+  `ruff` 0.17.8.
 
 ## [0.0.18] - 2026-10-25
 
