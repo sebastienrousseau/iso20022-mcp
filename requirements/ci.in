@@ -22,3 +22,5 @@ reuse[charset-normalizer]>=6.3.0
 # Complexity gate: scripts/check_complexity.py and complexipy.
 radon>=6.0
 complexipy>=9.0.0
+# `make man` builds the manual page from the argument parser.
+argparse-manpage>=4.8
